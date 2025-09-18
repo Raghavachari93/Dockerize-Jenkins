@@ -1,0 +1,10 @@
+git
+workflow-aggregator   # Pipeline support
+docker-workflow
+credentials
+configuration-as-code
+github
+matrix-auth
+blueocean
+pipeline-stage-view
+
